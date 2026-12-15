@@ -1,0 +1,18 @@
+# no data or results in the repo (CLAUDE.md rule 7; CDC WONDER bans publishing cells of 1-9 births)
+data/
+output/
+*.csv
+*.tsv
+*.dta
+*.sav
+*.por
+*.xlsx
+*.xls
+*.zip
+*.gz
+*.parquet
+*.log
+.DS_Store
+__pycache__/
+# keep the source log (documentation only)
+!data/raw/SOURCES.md
